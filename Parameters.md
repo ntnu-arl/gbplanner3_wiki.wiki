@@ -12,7 +12,7 @@ WARN
 INFO
 DEBUG
 ```
-Two separate variables control the verbosity level for [planner related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/d9ecc1f6ab597a6beb183ef058280ad207dc5bf9/planner_common/include/planner_common/params.h#L24) and [parameter loading related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/d9ecc1f6ab597a6beb183ef058280ad207dc5bf9/planner_common/include/planner_common/params.h#L25).
+Two separate variables control the verbosity level for [planner related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/planner_common/include/planner_common/params.h#L24) and [parameter loading related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/planner_common/include/planner_common/params.h#L25).
 
 ### Behavior Tree Parameters
 - `behavior_tree_path`: Path to the file containing the behavior tree for the mission
@@ -195,9 +195,9 @@ Note: The geofence zones are currently 2D
 
 ### Mapping Parameters
 Selecting TSDF vs ESDF:  
-The default method used is TSDF. To enable ESDF comment the `use_tsdf` parameter [here](https://github.com/ntnu-arl/gbplanner_ros/blob/d9ecc1f6ab597a6beb183ef058280ad207dc5bf9/planner_common/include/planner_common/map_manager_voxblox_impl.h#L24).
+The default method used is TSDF. To enable ESDF comment the `use_tsdf` parameter [here](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/map_manager/include/map_manager/map_manager_voxblox_impl.h#L24).
 
-Other parameters (set in config/\<robot_name\>/voxblox_config.yaml):
+Other parameters (set in config/\<robot_type\>/\<simulator_type\>\<mission_name\>/voxblox_config.yaml):
 - `world_frame`: Fixed frame used by the planner.
 - `tsdf_voxel_size`: Voxel size used for mapping. Even if ESDF is used, the same parameter sets the voxel size.
 - `truncation_distance`: Truncation distance for TSDF. Set to 2-5 times the voxel size.
@@ -217,10 +217,10 @@ WARN
 INFO
 DEBUG
 ```
-Two separate variables control the verbosity level for [planner related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/d9ecc1f6ab597a6beb183ef058280ad207dc5bf9/planner_control_interface/include/planner_control_interface/pci_manager.h#L12) and [parameter loading related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/d9ecc1f6ab597a6beb183ef058280ad207dc5bf9/planner_control_interface/include/planner_control_interface/pci_manager.h#L13).
+Two separate variables control the verbosity level for [planner related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/planner_control_interface/include/planner_control_interface/pci_manager.h#L14) and [parameter loading related verbosity](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/planner_control_interface/include/planner_control_interface/pci_manager.h#L15).
 
 ### Run Time Parameters:  
-These parameters are set in config/\<robot_name\>/planner_control_interface_sim_config.yaml  
+These parameters are set in config/\<robot_type\>/\<simulator_type\>\<mission_name\>/planner_control_interface_sim_config.yaml  
 - `run_mode`: If the planner is running on simulation or real robot. Options: kSim, kReal.
 - `trigger_mode`: If the planner will be triggered manually or automatically at the beginning of the mission. Options: kManual, kAuto
 - `robot_type`: Aerial or ground robot. Options: kAerial, kGround
