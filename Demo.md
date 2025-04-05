@@ -39,26 +39,26 @@ The following environments are provided for the Gazebo Classic Simulator:
 ```bash
 roslaunch gbplanner uav_gzc_cave_exploration.launch
 ```
-![Cave](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/gzc_cave.gif)
+![Cave](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/gzc_cave.gif)
 
 2. NIOSH mine: Underground multi-branched mine
 ```bash
 roslaunch gbplanner uav_gzc_niosh_exploration.launch
 ```
-![Niosh](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/niosh.png)
+![Niosh](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/niosh.png)
 
 3. Environment used during the DARPA Subterranean Challenge Final Event
 ```bash
 roslaunch gbplanner uav_gzc_subt_final_exploration.launch
 ```
-![subt_final](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/subt_final.png)
+![subt_final](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/subt_final.png)
 
 The following environments are provided for the Gazebo Simulator:
 1. Underground cave
 ```bash
 roslaunch gbplanner uav_gz_cave_exploration.launch
 ```
-![gz_cave](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/gzc_cave.gif)
+![gz_cave](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/gzc_cave.gif)
 
 ### UAV Inspection
 The following environments are provided for the Gazebo Classic Simulator:
@@ -66,14 +66,14 @@ The following environments are provided for the Gazebo Classic Simulator:
 ```bash
 roslaunch gbplanner uav_gzc_bwt_inspection.launch
 ```
-![bwt](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/bwt_insp.png)
+![bwt](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/bwt_insp.png)
 
 The following environments are provided for the Gazebo Simulator:
 1. Exploration and Inspection of a Cargo Tank with a LiDAR and an actuated camera
 ```bash
 roslaunch gbplanner uav_gz_cargo_act_cam_inspection.launch
 ```
-![cargo_hold](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/cargo_hold.png)
+![cargo_hold](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/cargo_hold.png)
 
 ### UGV Exploration
 The following environments are provided for the Gazebo Classic Simulator:
@@ -81,19 +81,19 @@ The following environments are provided for the Gazebo Classic Simulator:
 ```bash
 roslaunch gbplanner ugv_gzc_niosh_exploration.launch
 ```
-![NioshSimple](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/niosh_simple_ugv.png)
+![NioshSimple](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/niosh_simple_ugv.png)
 2. Underground multi-level factory
 ```bash
 roslaunch gbplanner ugv_gzc_urban_exploration.launch
 ```
-![urban](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/img/envs/urban.png)
+![urban](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/envs/urban.png)
 
 ## Using custom world
 To use a custom world file either in Gazebo or Gazebo Classic, follow these steps:
 1. Create a simulation launch file similar to one of the demo launch files in the `arl_gazebo_sim` package, e.g. [this](https://github.com/ntnu-arl/arl_gazebo_sim/blob/main/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch).
-2. Update the path to the world file [here](https://github.com/ntnu-arl/arl_gazebo_sim/blob/2f4cd02c3907940e9337964fe1d0c43ba381e4e3/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L11).
-3. Make sure to add the path to your models to the [`GAZEBO_MODEL_PATH`](https://github.com/ntnu-arl/arl_gazebo_sim/blob/2f4cd02c3907940e9337964fe1d0c43ba381e4e3/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L21C13-L21C30).
-4. Create a planner launch file similar to one of the demo files in the `gbplanner` package, e.g. [this](https://github.com/ntnu-arl/gbplanner3/blob/prerelease/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch).
-5. Add the path to your newly created simulation launch in your planner launch file [here](https://github.com/ntnu-arl/gbplanner3/blob/fb4a4b3d6a646b413164bc212dd8a3a7e317c594/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch#L22).
-6. Create a config folder similar to the demo ones, e.g. [this](https://github.com/ntnu-arl/gbplanner3/tree/prerelease/gbplanner/config/uav/gzc/cave_exploration), for the parameter files. Details about the various parameters can be found in TODO.
-7. Update the path to the config folder [here](https://github.com/ntnu-arl/gbplanner3/blob/fb4a4b3d6a646b413164bc212dd8a3a7e317c594/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch#L5). **Note:** this path is relative to the path `$(find gbplanner)/config/`.
+2. Update the path to the world file [here](https://github.com/ntnu-arl/arl_gazebo_sim_ros/blob/3ab08992f7fb425552cce06b87529bcf6fe91ccb/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L11).
+3. Make sure to add the path to your models to the [`GAZEBO_MODEL_PATH`](https://github.com/ntnu-arl/arl_gazebo_sim_ros/blob/3ab08992f7fb425552cce06b87529bcf6fe91ccb/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L21).
+4. Create a planner launch file similar to one of the demo files in the `gbplanner` package, e.g. [this](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch).
+5. Add the path to your newly created simulation launch in your planner launch file [here](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch#L22).
+6. Create a config folder similar to the demo ones, e.g. [this](https://github.com/ntnu-arl/gbplanner_ros/tree/gbplanner3/gbplanner/config/uav/gzc/cave_exploration), for the parameter files. Details about the various parameters can be found in the wiki [here](https://github.com/ntnu-arl/gbplanner3_wiki/wiki/Parameters).
+7. Update the path to the config folder [here](https://github.com/ntnu-arl/gbplanner_ros/blob/f13e8ee456951bfa9009f5cc7d24ee5505449c06/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch#L5). **Note:** this path is relative to the path `$(find gbplanner)/config/`.
