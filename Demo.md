@@ -1,7 +1,7 @@
 This page describes the instructions to run the demos in various environments using diverse robot configurations.
 
 The repository provides launch and config files for several scenarios that can be tested out of the box.
-These are organized in the [launch](https://github.com/ntnu-arl/gbplanner3/tree/prerelease/gbplanner/launch) folder inside the `gbplanner` package. 
+These are organized in the [launch](https://github.com/ntnu-arl/gbplanner_ros/tree/gbplanner3/gbplanner/launch) folder inside the `gbplanner` package. 
 A folder is created for each UAV type with folders for **Gazebo (gz)** or **Gazebo Classic (gzc)** containing the ros launch files for the various demo environments.
 An example directory structure looks like this:
 ```
@@ -90,7 +90,7 @@ roslaunch gbplanner ugv_gzc_urban_exploration.launch
 
 ## Using custom world
 To use a custom world file either in Gazebo or Gazebo Classic, follow these steps:
-1. Create a simulation launch file similar to one of the demo launch files in the `arl_gazebo_sim` package, e.g. [this](https://github.com/ntnu-arl/arl_gazebo_sim/blob/main/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch).
+1. Create a simulation launch file similar to one of the demo launch files in the `arl_gazebo_sim` package, e.g. [this](https://github.com/ntnu-arl/arl_gazebo_sim_ros/blob/main/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L21).
 2. Update the path to the world file [here](https://github.com/ntnu-arl/arl_gazebo_sim_ros/blob/3ab08992f7fb425552cce06b87529bcf6fe91ccb/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L11).
 3. Make sure to add the path to your models to the [`GAZEBO_MODEL_PATH`](https://github.com/ntnu-arl/arl_gazebo_sim_ros/blob/3ab08992f7fb425552cce06b87529bcf6fe91ccb/arl_gazebo_sim/gzc/uav_sim/launch/uav_gzc_cave_exploration.launch#L21).
 4. Create a planner launch file similar to one of the demo files in the `gbplanner` package, e.g. [this](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/gbplanner/launch/uav/gzc/uav_gzc_cave_exploration.launch).
