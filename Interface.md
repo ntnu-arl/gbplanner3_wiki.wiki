@@ -8,8 +8,8 @@ Different ROS services are provided to call different features of the planner. T
 - ```planner_control_interface/stop_request``` ([std_srvs/Trigger](http://docs.ros.org/en/noetic/api/std_srvs/html/srv/Trigger.html)): Stop the planner and bring the robot to a halt.
 - ```planner_control_interface/std_srvs/homing_trigger``` ([std_srvs/Trigger](http://docs.ros.org/en/noetic/api/std_srvs/html/srv/Trigger.html)): Trigger homing manuever. Planner will return to the home location after finishing the current planning iteration.
 - ```planner_control_interface/std_srvs/go_to_waypoint``` ([std_srvs/Trigger](http://docs.ros.org/en/noetic/api/std_srvs/html/srv/Trigger.html)): Service to plan a path to the given waypoint along the global graph. Note: The Global graph will only start building when the planner is triggered for the first time.
-- ```pci_initialization_trigger``` ([planner_msgs/pci_initialization](https://github.com/ntnu-arl/gbplanner_ros/tree/gbplanner2/planner_msgs/srv/pci_initialization.srv)): Trigger initialization motion.
-- ```pci_global``` ([planner_msgs/pci_global](https://github.com/ntnu-arl/gbplanner_ros/tree/gbplanner2/planner_msgs/srv/pci_global.srv)): Trigger global planner to send the robot to a specific vertex in the global graph (need to know the id of that vertex).
+- ```pci_initialization_trigger``` ([planner_msgs/pci_initialization](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/planner_msgs/srv/pci_initialization.srv)): Trigger initialization motion.
+- ```pci_global``` ([planner_msgs/pci_global](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/planner_msgs/srv/pci_global.srv)): Trigger global planner to send the robot to a specific vertex in the global graph (need to know the id of that vertex).
 - ```/planner_control_interface/std_srvs/inspection_srv_trigger```([std_srvs/Trigger](http://docs.ros.org/en/noetic/api/std_srvs/html/srv/Trigger.html)): Trigger inspection mode. Planner calculates one path to inspect the mapped surfaces inside the global bounding box.
 
 ## Output Interface
@@ -24,10 +24,10 @@ The PCI publishes the path on two topics:
 - ```pose_stamped``` ([geometry_msgs/PoseStamped](http://docs.ros.org/en/noetic/api/geometry_msgs/html/msg/PoseStamped.html)): Robot pose in PoseStamped format.
 - ```odometry``` ([nav_msgs/Odometry](http://docs.ros.org/en/noetic/api/nav_msgs/html/msg/Odometry.html)): Robot's odometry.
 - ```cam_pitch``` ([sensor_msgs/JointState](https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/JointState.html)): Pitch angle of the actuated camera.
-- ```/robot_status``` ([planner_msgs/RobotStatus](https://github.com/ntnu-arl/gbplanner_ros/tree/gbplanner2/planner_msgs/msg/RobotStatus.msg)): Topic used to get the time remaining before the battery runs out.
+- ```/robot_status``` ([planner_msgs/RobotStatus](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/planner_msgs/msg/RobotStatus.msg)): Topic used to get the time remaining before the battery runs out.
 - ```/gbplanner_node/tsdf_map_in``` ([voxblox_msgs/Layer](https://github.com/ethz-asl/voxblox/blob/master/voxblox_msgs/msg/Layer.msg)): Input voxblox TSDF map if an external map is to be fed to the planner
 - ```/gbplanner_node/esdf_map_in``` ([voxblox_msgs/Layer](https://github.com/ethz-asl/voxblox/blob/master/voxblox_msgs/msg/Layer.msg)): Input voxblox ESDF map if an external map is to be fed to the planner
-- ```manhole_detections``` ([planner_msgs::MultipleManholeDetections](TODO)): The planner can subscribe to locations of openings, which can be used to calculate a path through them. Such openings are useful to explicitly highlight entities such as doors/windows for the robot to plan through.
+- ```manhole_detections``` ([planner_msgs/MultipleManholeDetections](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/planner_msgs/msg/MultipleManholeDetections.msg)): The planner can subscribe to locations of openings, which can be used to calculate a path through them. Such openings are useful to explicitly highlight entities such as doors/windows for the robot to plan through.
 
 ### Planner Control Interface:
 - ```pose``` ([geometry_msgs/PoseWithCovarianceStamped](http://docs.ros.org/en/noetic/api/geometry_msgs/html/msg/PoseWithCovarianceStamped.html)): Robot pose in PoseWithCovarianceStamped format.
@@ -49,7 +49,7 @@ The PCI publishes the path on two topics:
 - ```/gbplanner_node/esdf_pointcloud``` ([sensor_msgs/PointCloud2](http://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/PointCloud2.html)): Voxblox ESDF map published as a pointcloud
 - ```/gbplanner_node/esdf_slice``` ([sensor_msgs/PointCloud2](http://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/PointCloud2.html)): Slice of voxblox ESDF map at a set height published as a pointcloud
 - ```/pci_command_trajectory_vis``` ([visualization_msgs/MarkerArray](http://docs.ros.org/en/noetic/api/visualization_msgs/html/msg/MarkerArray.html)): Visualization of the trajectory to be followed by the robot
-- Topics starting with ```vis/``` ([visualization_msgs/MarkerArray](http://docs.ros.org/en/noetic/api/visualization_msgs/html/msg/MarkerArray.html)): Visualization markers to visualize various parts of the planner. Please refer to [gbplanner_viz.h](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner2/gbplanner/include/gbplanner/gbplanner_rviz.h) for details about each topic.
+- Topics starting with ```vis/``` ([visualization_msgs/MarkerArray](http://docs.ros.org/en/noetic/api/visualization_msgs/html/msg/MarkerArray.html)): Visualization markers to visualize various parts of the planner. Please refer to [gbplanner_rviz.h](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/gbplanner/include/gbplanner/gbplanner_rviz.h) for details about each topic.
 
 ### Planner Control Interface:
 - ```gbplanner/go_to_waypoint_pose_visualization``` ([visualization_msgs/MarkerArray](http://docs.ros.org/en/noetic/api/visualization_msgs/html/msg/MarkerArray.html)): Visualization of the waypoint to go to along the global graph.
