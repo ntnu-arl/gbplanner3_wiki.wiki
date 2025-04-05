@@ -17,10 +17,6 @@ The PCI publishes the path on two topics:
 - ```command/trajectory``` ([trajectory_msgs/MultiDOFJointTrajectory](http://docs.ros.org/en/noetic/api/trajectory_msgs/html/msg/MultiDOFJointTrajectory.html))
 - ```/gbplanner_path``` ([nav_msgs::Path](https://docs.ros.org/en/noetic/api/nav_msgs/html/msg/Path.html))
 
-To enable this mode set the ```output_type``` in the planner_control_interface_sim_config.yaml to ```kTopic``` as shown [here](https://github.com/ntnu-arl/gbplanner_ros/blob/d9ecc1f6ab597a6beb183ef058280ad207dc5bf9/gbplanner/config/rmf_obelix/planner_control_interface_sim_config.yaml#L4).
-
-The aerial robot demo in the [Demo](Demo) section uses the topic-based interface.
-
 
 ## Subscribed Topics
 ### GBPlanner:
