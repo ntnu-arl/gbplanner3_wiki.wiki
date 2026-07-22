@@ -27,6 +27,7 @@ launch
 
 ## GBPlanner Control Panel
 ![GBPlanner Control Panel](https://github.com/ntnu-arl/gbplanner_ros/blob/gbplanner3/img/gbplanner_control_panel/gbplanner_control_panel_exp.png)
+
 The GBPlanner Control panel in RViz provides the main commands used to operate the planner.
 - **_Start Planner_ :** starts continuous autonomous planning.
 - **_Start Single Planner_ :** runs the planner once and generates a single path.
