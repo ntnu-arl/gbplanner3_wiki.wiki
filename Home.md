@@ -1,12 +1,12 @@
-# GBPlanner 3.0: Universal Exploration and Inspection Path Planning across Robot Morphologies
+# OmniPlanner: Universal Exploration and Inspection Path Planning Across Robot Morphologies (aka GBPlanner 3.0)
 
-Welcome to the GBPlanner 3.0 wiki!
+Welcome to the OmniPlanner wiki!
 
 This wiki provides installation instructions, examples, configuration guidance, and documentation for running the planner on aerial, ground, and underwater robotic platforms.
 
 ## Planner Overview
 
-GBPlanner 3.0 is a unified path-planning framework for autonomous operation in uknown environments. It supports three mission behaviors within the same architecture:
+OmniPlanner is a unified path-planning framework for autonomous operation in uknown environments. It supports three mission behaviors within the same architecture:
 
 - **Volumetric exploration**
 - **Visual inspection**
@@ -82,7 +82,7 @@ The target reach behavior guides the robot toward a user-defined position, inclu
 
 ## Extensions from GBPlanner 2.0
 
-GBPlanner 3.0 retains the bifurcated local-global architecture of GBPlanner 2.0, but extends it from a morphology-aware exploration planner into a multi-behavior and cross-domain planning framework.
+OmniPlanner retains the bifurcated local-global architecture of GBPlanner 2.0, but extends it from a morphology-aware exploration planner into a multi-behavior and cross-domain planning framework.
 
 The main extensions are:
 
@@ -95,16 +95,7 @@ The main extensions are:
 - **Batch graph construction:** simultaneous sampling and connectivity evaluation for faster discovery of reachable branches and compartments
 - **Broader validation:** demonstrations across aerial, ground, underwater, and marsupial ground-aerial systems in simulation and field deployments
 
-GBPlanner 2.0 was designed specifically for exploration. GBPlanner 3.0 generalizes its local-global graph architecture by expressing task differences as modular objectives and robot differences as adaptation layers, while keeping the common planning kernel unchanged.
+GBPlanner 2.0 was designed specifically for exploration. OmniPlanner generalizes its local-global graph architecture by expressing task differences as modular objectives and robot differences as adaptation layers, while keeping the common planning kernel unchanged.
 
 ## Acknowledgements
-This open-source release is based upon work supported by a) the **Defense Advanced Research Projects Agency (DARPA)** under Agreement No. HR00111820045, b) the **Research Council of Norway project SENTIENT** (under grant aggreement no. 321435), the **European Commission Horizon Europe** grants (under grant agreement no. 101121321, 101120732, 101119774, 101070405), and c) the **USDA NIFA Award** 2020-67021-30754
-
-
-## Project contributing to the development of the planner
-- DARPA Subterranean Challenge - The project in which the method was developed initially
-- SENTIENT (Funding by Research Council of Norway)
-- SYNERGISE (Funding through Horizon Europe)
-- AUTOASSESS (Funding through Horizon Europe)
-- SPEAR (Funding through Horizon Europe)
-- DIGIFOREST (Funding through Horizon Europe)
+This open-source release is based upon work supported by a) the Research Council of Norway under Grant NCEI (No. 357451) and b) the European Commission under the Horizon Europe Programme through Grants SYNERGISE (No. 101121321), AUTOASSESS (No. 101120732), SPEAR (No. 101119774), and DIGIFOREST (No. 101070405).
